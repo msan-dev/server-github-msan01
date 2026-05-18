@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Acceso Restringido - Alumno msan01"
+AuthUserFile /etc/apache2/.htpasswd
+Require valid-user
